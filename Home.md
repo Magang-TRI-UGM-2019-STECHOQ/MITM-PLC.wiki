@@ -19,3 +19,4 @@
 - [Tutorial penggunaan Codesys Festo](https://github.com/Magang-TRI-UGM-2019-STECHOQ/MITM-PLC/wiki/Tutorial-Festo-CPX-E-CEC-C1)
 - [Sampel Wireshark ketika download dan scan](https://github.com/Magang-TRI-UGM-2019-STECHOQ/MITM-PLC/wiki/Capture-packets-on-download-and-scan)
 - [Tutorial mengekstrak file dari wireshark](https://github.com/Magang-TRI-UGM-2019-STECHOQ/MITM-PLC/wiki/Extract-file-from-Wireshark)
+- [Pengetesan proxy UDP dan transaksi sederhana melalui UDP](https://github.com/Magang-TRI-UGM-2019-STECHOQ/MITM-PLC/wiki/Test-Proxy-on-UDP-and-simple-transaction-in-UDP)
